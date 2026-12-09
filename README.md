@@ -1,5 +1,8 @@
 # FonexOS for ThinkPad T480
-Officially maintained by Forever Software, FonexOS Team
+Officially maintained by The Fonex Association (TFA)
+
+# Device image
+![Picsart](https://mac24h.vn/images/detailed/89/869_233.jpg)
 
 # Team's Machine
 | Hardware |                Name              |
