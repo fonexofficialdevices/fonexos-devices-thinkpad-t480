@@ -16,7 +16,7 @@ Officially maintained by The Fonex Association (TFA)
 # Support
 | Components |             Version              |
 | ---------- | -------------------------------- |
-| FonexOS    | Arrow-R (Refresh) F45            |
+| FonexOS    | Arrow-R (Refresh) F45 / Code: AA |
 | Kernel     | 6.12                             |
 
 
