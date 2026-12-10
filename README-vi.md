@@ -1,5 +1,5 @@
 # FonexOS dành cho ThinkPad T480
-Được bâo trì chính thức bởi Hiệp hội Fonex (The Fonex Association - TFA)
+Được bâo trì chính thức bởi **Hiệp hội Fonex** (The Fonex Association - TFA)
 
 # Hình ảnh của thiết bị
 ![Picsart](https://mac24h.vn/images/detailed/89/869_233.jpg)
