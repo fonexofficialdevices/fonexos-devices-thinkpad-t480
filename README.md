@@ -13,5 +13,11 @@ Officially maintained by The Fonex Association (TFA)
 | BIOS     | 1.56                             |
 | OS       | Windows 11 + FonexOS             |
 
+# Support
+| Components |             Version              |
+| ---------- | -------------------------------- |
+| FonexOS    | Arrow-R (Refresh) F45            |
+| Kernel     | 6.12                             |
+
 
 To learn more about FonexOS, [click here](https://github.com/FRVRsoftware/FonexOS)
