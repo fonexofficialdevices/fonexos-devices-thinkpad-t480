@@ -14,10 +14,11 @@ Officially maintained by The Fonex Association (TFA)
 | OS       | Windows 11 + FonexOS             |
 
 # Support
-| Components |             Version              |
-| ---------- | -------------------------------- |
-| FonexOS    | Arrow-R (Refresh) F45 / Code: AA |
-| Kernel     | 6.12                             |
+| Components      |             Version              |
+| ----------------| -------------------------------- |
+| FonexOS         | Arrow-R (Refresh) F45 / Code: AA |
+| Kernel          | 6.12                             |
+| Features support| AF                               |
 
 
 To learn more about FonexOS, [click here](https://github.com/FRVRsoftware/FonexOS)
